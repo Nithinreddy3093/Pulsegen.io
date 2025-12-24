@@ -1,0 +1,8 @@
+{
+  "name": "PulseGen Trend Analyzer",
+  "description": "An Agentic AI-powered trend analysis tool for app reviews, identifying evolving issues, requests, and feedback with high recall and automated topic deduplication.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
